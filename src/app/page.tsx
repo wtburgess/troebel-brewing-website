@@ -45,7 +45,6 @@ export default async function Home() {
             <a href="#bieren" className="btn" style={{ fontSize: '1rem', padding: '.65rem 2rem' }}>Onze bieren →</a>
             <a href="#contact" className="btn-outline">Samenwerken</a>
           </div>
-          <div className="hero-tag">geen filter</div>
         </div>
         <div className="hero-right">
           <div className="hero-label">Brouwsels // Antwerpen</div>
